@@ -5,3 +5,4 @@ gem 'sinatra-activerecord'
 gem 'sqlite3'
 gem 'json'
 gem 'rake'
+gem 'puma' # High-performance web server
